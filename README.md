@@ -1,5 +1,4 @@
-<!-- ✏️ Replace YOUR_NAME and YOUR_LINKEDIN_USERNAME, then save this file as README.md
-     inside a public repo named exactly like your GitHub username. -->
+
 
 <div align="center">
 <a href="https://git.io/typing-svg">
